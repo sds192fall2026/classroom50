@@ -183,6 +183,22 @@
       "grading": {
         "mode": "off"
       }
+    },
+    {
+      "slug": "lab9",
+      "name": "Lab9",
+      "mode": "individual",
+      "autograder": "default",
+      "feedback_pr": true,
+      "no_autograder": true,
+      "template": {
+        "owner": "sds192fall2026",
+        "repo": "Lab9",
+        "branch": "main"
+      },
+      "grading": {
+        "mode": "off"
+      }
     }
   ]
 }

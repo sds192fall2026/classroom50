@@ -1206,7 +1206,7 @@
     "project2": {
       "type": "team",
       "entries": [],
-      "collected_at": "2026-11-22T17:43:22Z",
+      "collected_at": "2026-12-15T15:31:31Z",
       "detected": [
         {
           "owner": "group-10",
@@ -1255,8 +1255,8 @@
         },
         {
           "owner": "group-6",
-          "count": 78,
-          "latest_datetime": "2026-11-17T22:51:23Z",
+          "count": 86,
+          "latest_datetime": "2026-12-09T22:03:27Z",
           "kind": "commit",
           "member_usernames": [
             "dperezorellana-ui",
@@ -1266,8 +1266,8 @@
         },
         {
           "owner": "group-7",
-          "count": 24,
-          "latest_datetime": "2026-11-15T01:47:20Z",
+          "count": 31,
+          "latest_datetime": "2026-12-11T20:36:48Z",
           "kind": "commit",
           "member_usernames": [
             "eshehab3137",
@@ -1277,8 +1277,8 @@
         },
         {
           "owner": "group-8",
-          "count": 3,
-          "latest_datetime": "2026-11-17T00:54:39Z",
+          "count": 5,
+          "latest_datetime": "2026-12-12T01:22:12Z",
           "kind": "commit",
           "member_usernames": [
             "madelynhu",

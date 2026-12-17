@@ -1501,7 +1501,7 @@
     "project3": {
       "type": "team",
       "entries": [],
-      "collected_at": "2026-12-15T01:40:33Z",
+      "collected_at": "2026-12-17T13:21:07Z",
       "detected": [
         {
           "owner": "group-10",
@@ -1516,8 +1516,8 @@
         },
         {
           "owner": "group-3",
-          "count": 9,
-          "latest_datetime": "2026-12-11T14:05:21Z",
+          "count": 11,
+          "latest_datetime": "2026-12-15T13:40:07Z",
           "kind": "commit",
           "member_usernames": [
             "dperezorellana-ui",
@@ -1539,8 +1539,8 @@
         },
         {
           "owner": "group-5",
-          "count": 6,
-          "latest_datetime": "2026-12-14T14:05:23Z",
+          "count": 7,
+          "latest_datetime": "2026-12-15T20:37:02Z",
           "kind": "commit",
           "member_usernames": [
             "eileenxu524",
@@ -1550,8 +1550,8 @@
         },
         {
           "owner": "group-6",
-          "count": 5,
-          "latest_datetime": "2026-12-15T00:59:06Z",
+          "count": 9,
+          "latest_datetime": "2026-12-15T01:56:05Z",
           "kind": "commit",
           "member_usernames": [
             "maryalicewieland",
@@ -1561,8 +1561,8 @@
         },
         {
           "owner": "group-7",
-          "count": 56,
-          "latest_datetime": "2026-12-14T19:55:04Z",
+          "count": 57,
+          "latest_datetime": "2026-12-15T01:48:35Z",
           "kind": "commit",
           "member_usernames": [
             "juliabergles1",
@@ -1583,8 +1583,8 @@
         },
         {
           "owner": "group-9",
-          "count": 7,
-          "latest_datetime": "2026-12-12T00:49:56Z",
+          "count": 8,
+          "latest_datetime": "2026-12-16T01:28:56Z",
           "kind": "commit",
           "member_usernames": [
             "fridali0122",
